@@ -72,10 +72,51 @@ In the next chapter, we will discuss the makefile. This is, of course, a very fu
 # Exercises
 Here are some optional exercises to flex them coding muscles. These are just ideas -- do what you want with the code to help you understand. These are all doable with what you learnt in this chapter.
 
- - Change the console window to the bottom window. 
- - Change the text being printed to the console to say 'Hello 3DS Homebrew!'.  
- - Print the text to different coordinates, using the escape sequence discussed above.
- - Write a few lines enabling the text to always be printed at the centre of the screen.
- - Print some text only when a specific button is pressed down (a list of buttons can be found [here](https://smealum.github.io/ctrulib/hid_8h.html#abbbf0e1f3a79a75e459e19f85a66bee6)). 
- - Try swapping around a few of the functions in the code. Try and work out how and why it breaks stuff. 
+1. Change the console window to the bottom window. 
+
+<details>
+  <summary>Answer</summary>
+  
+Change `consoleInit(GFX_TOP, NULL);` to `consoleInit(GFX_BOTTOM, NULL);`
+</details>
+
+2. Change the text being printed to the console to say 'Hello 3DS Homebrew!'.  
+<details>
+  <summary>Answer</summary>
+  
+Change `printf("Hello, world!\n");` to `printf("Hello 3DS Homebrew!\n");`
+</details>
+3. Print the text to different coordinates, using the escape sequence discussed above.
+<details>
+  <summary>Answer</summary>
+  
+You can do this in a lot of ways. Here is an example: `printf("\x1b[15;15HHello, world!\n");` 
+</details>
+
+4. Write a few lines enabling the text to always be printed at the centre of the screen.
+<details>
+  <summary>Answer</summary>
+  Coming soon.
+
+</details>
+
+5. Print some text only when a specific button is pressed down (a list of buttons can be found [here](https://smealum.github.io/ctrulib/hid_8h.html#abbbf0e1f3a79a75e459e19f85a66bee6)).
+<details>
+  <summary>Answer</summary>
+  
+You can do this in a number of ways. There is a [complete example here](https://github.com/devkitPro/3ds-examples/tree/master/input/read-controls) that shows you how to show every button input. 
+As long as you put the code somewhere after kDown and before the end of the while loop, it should be fine.
+An example would be:
+`if (kDown & KEY_START)
+{
+    break; // break in order to return to hbmenu
+}
+if (kDown & KEY_A) 
+{
+    printf("User pressed A!");
+}
+`
+
+</details> 
+6. Try swapping around a few of the functions in the code. Try and work out how and why it breaks stuff. 
 
