@@ -10,7 +10,17 @@ You need a development environment in which to write your code. I assume you alr
 ### 3: Create your project folder.
 Thirdly, you need to set up your project folder. I typically put this in my C:/ folder, but it can go anywhere. Make sure there are **no spaces in the path at all**, as devkitPro can be finnicky with this. i.e., `C:\my3dsGame\myGame` is fine, but `C:\my 3ds Game\myGame` may cause issues in the future, so avoid it! Go ahead and copy [this template](https://github.com/devkitPro/3ds-examples/tree/master/templates/application) into your project folder. This is essential. Try not to edit it -- I'll explain what everything does later on.
 
-## Optional: testing your code
+## Compiling source code
+To compile your source code after editing, you must use the make utility within your terminal.
+
+1. Open a terminal/Command Prompt window.
+2. Navigate to your project directory where the code is saved, e.g. `cd C:/folder/where/your/project/lives`
+3. Execute the `make` command. 
+
+The compiled project will be within the final folder within the path you specified up there. The compiled code will have the same name as the folder the files were in unless specified otherwise.
+
+
+## Testing your code
 ### On your PC
 You ideally want to be able to test your code on a 3DS-like environment. I say this section is optional but it isn't, really. I test all code on a free, open-source 3DS emulator called [Citra](https://citra-emu.org/). As we are only running our own code on it, it is legal to use. We will only be running `.3dsx` files on Citra, so no extra configuration is required. 
 ### On a 3DS system
