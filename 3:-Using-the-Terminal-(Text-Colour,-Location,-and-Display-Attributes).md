@@ -42,7 +42,7 @@ Number | Colour
 46 | Cyan
 47 | White
 
-Here is an image showing the full range of font colours in both full and half-bright form. The bottom screen shows the fonts against a white background. Code is run on Citra; it'll look slightly different on a 3DS. 
+Here is an image showing the full range of font colours in both full and half-bright form. The bottom screen shows the fonts against a white background. Code is run on Citra; it'll look slightly different on a 3DS. The source code is located [here](https://github.com/crumpetsss/3DSHomebrewDevelopmentTutorial/tree/master/Lesson%203), and I'd reccomend running it (or making your own version) on your 3DS to learn what it looks like.
 
 ![Image showing the full range of colours on a 3DS terminal.](https://user-images.githubusercontent.com/56762567/83336215-6c65b900-a2a9-11ea-946e-cec73b9b5f87.PNG)
 
