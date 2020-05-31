@@ -53,4 +53,4 @@ We can set our text against a coloured background. This is done by setting two p
 
 We can change the cursor to print text in a certain location, denoted by its x, y coordinates where x is the column and y is the row to which you want to start printing.
 
-The top screen has 30 rows and 50 columns, and the smaller bottom screen has 30 rows and 40 columns. If you try to print outside of these bounds, several strange things can happen such as text breaking over multiple lines, not appearing, etc. You can set these values by changing the escape sequence to ``\x1b[a,cH`` where _a_ is the column you want to print to and _c_ is the row.
+The top screen has 30 rows and 50 columns, and the smaller bottom screen has 30 rows and 40 columns. If you try to print outside of these bounds, several strange things can happen such as text breaking over multiple lines, not appearing, etc. You can set these values by changing the escape sequence to ``\x1b[a;cH`` where _a_ is the column you want to print to and _c_ is the row.
